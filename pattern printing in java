@@ -1,0 +1,369 @@
+// PIRNTING A SOLID SQUARE USING FOR LOOP
+
+
+/*
+import java.util.*;
+
+public class Pattern
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		System.out.println("Enter the number of rows");
+		int a = sc.nextInt();
+		
+		System.out.println("Enter the number of column");
+		int b = sc.nextInt();
+		
+		for(int i = 0; i<a;i++){
+		 for(int j =0;j<b;j++){
+		  System.out.print(" *");
+		 }
+		 System.out.println();
+		}
+	}
+}
+*/
+
+
+/* PRINTING PATTERN LIKE
+
+  * * * * * *
+  *         *
+  *         *
+  *         *
+  *         *
+  * * * * * *
+  */
+  
+ 
+ 
+ /*
+ 
+import java.util.*;
+
+public class Pattern
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		System.out.println("Enter the number of rows");
+		int a = sc.nextInt();
+		
+		System.out.println("Enter the number of column");
+		int b = sc.nextInt();
+		
+		for(int i = 1; i<=a;i++){
+		 for(int j =1;j<=b;j++){
+		  
+		  if(i==1 || j==1 || i==a || j==b ){
+		  System.out.print(" *");
+		 }
+		 else{
+		  System.out.print("  ");
+		 }
+		 }
+		 System.out.println();
+		}
+	}
+}
+  
+  
+  
+*/
+
+
+// PRINTING HALF PYRAMID 
+
+
+
+/*  
+
+
+import java.util.*;
+
+public class Pattern{
+ 
+ public static void main(String[] args){
+  
+ System.out.println("enter the length of the row till you want to get the Pattern ");
+ 
+ Scanner sc = new Scanner(System.in);
+ int a = sc.nextInt();
+ 
+ System.out.println(" ");
+ 
+ for(int i=0; i<a; i++){
+  for(int j=0; j<=i; j++){
+   System.out.print(" *");
+  }
+  System.out.println("");
+ }
+ 
+ 
+}
+} 
+
+*/
+  
+  
+// PRINTING INVERTED PYRAMID
+
+/*
+
+import java.util.*;
+
+class Pattern {
+ 
+ public static void main(String[] args){
+  
+  System.out.println("enter the length of the rows ");
+  
+  Scanner sc = new Scanner(System.in);
+  int a = sc.nextInt();
+  
+  for(int i = a; i>0; i--){
+   for(int j=1; j<=i; j++){
+    System.out.print("*");
+   }
+   System.out.println("");
+  }
+ }
+ 
+}
+  
+*/  
+  
+  
+// PRINTING PATTERN LIKE
+
+/*
+
+
+       *
+     * *
+   * * *
+ * * * *
+
+*/
+
+
+
+/*
+
+import java.util.*;
+
+class Pattern {
+ 
+ public static void main(String[] args){
+  
+  System.out.println("enter the number of rows ");
+  
+  Scanner sc = new Scanner(System.in);
+  int n = sc.nextInt();
+  
+  for(int i = 0; i<n; i++){
+   // inner loop --> sapce Pattern
+   
+   for(int j =0; j<(n-i);j++){
+    System.out.print(" ");
+  
+   }
+   
+   for(int j = 0; j<=i; j++){
+    System.out.print("*");
+    
+   }
+   System.out.println("");
+  }
+  
+ }
+} 
+
+*/
+
+// PRINTING PATTERN LIKE
+
+/*
+
+1
+1 2
+1 2 3
+1 2 3 4
+1 2 3 4 5
+
+*/
+
+
+/*
+
+import java.util.*;
+
+class Pattern {
+ 
+ public static void main(String[] args){
+  
+  System.out.println("enter the number of rows ");
+  
+  Scanner sc = new Scanner(System.in);
+  int n = sc.nextInt();
+  System.out.println(" her is the pattern ");
+  
+  
+   for(int i =1; i<=n; i++){
+    
+    for(int j = 1; j<=i; j++){
+    System.out.print(j+" ");
+    
+   }
+    System.out.println("");
+   }
+   
+  }
+  
+ }
+ 
+ 
+ */
+ 
+// PRINTING PATTERN LIKE
+
+/*
+
+1 2 3 4 5
+1 2 3 4
+1 2 3
+1 2
+1
+
+*/
+
+/*
+
+import java.util.*;
+
+class Pattern {
+ 
+ public static void main(String[] args){
+  
+  System.out.println("enter the number of rows ");
+  
+  Scanner sc = new Scanner(System.in);
+  int n = sc.nextInt();
+  System.out.println(" her is the pattern ");
+  
+  
+   for(int i =n ; i>0; i--){
+    
+    for(int j = 1; j<=i; j++){
+    System.out.print(j+" ");
+    
+   }
+    System.out.println("");
+   }
+   
+  }
+  
+ }
+
+*/
+
+
+// PRINTING PATTERN LIKE
+
+
+/*
+
+
+1
+2 3
+4 5 6
+7 8 9 10
+11 12 13 14 15
+
+
+*/
+
+/*
+
+import java.util.*;
+
+class Pattern {
+ 
+ public static void main(String[] args){
+  
+  System.out.println("enter the number of rows ");
+  
+  Scanner sc = new Scanner(System.in);
+  int n = sc.nextInt();
+  System.out.println(" her is the pattern ");
+  int number = 1;
+  
+  
+   for(int i =1; i<=n; i++){
+    
+    for(int j = 1; j<=i; j++){
+    System.out.print(number+" ");
+    number++;
+   }
+    
+    System.out.println("");
+   }
+   
+  }
+  
+ }
+
+*/
+
+// PRINTING PATTERN LIKE
+
+/*
+
+1
+0 1
+1 0 1
+0 1 0 1
+1 0 1 0 1
+
+*/
+
+/*
+
+
+
+import java.util.*;
+
+class Pattern {
+ 
+ public static void main(String[] args){
+  
+  System.out.println("enter the number of rows ");
+  
+  Scanner sc = new Scanner(System.in);
+  int n = sc.nextInt();
+  System.out.println(" her is the pattern ");
+  
+  
+   for(int i =1; i<=n; i++){
+    
+    for(int j = 1; j<=i; j++){
+     if((i+j)%2==0){
+      System.out.print("1 ");
+     }
+     else {
+    System.out.print("0 ");
+    
+   }
+   }
+    
+    System.out.println("");
+   }
+   
+  }
+  
+ }
+
+
+*/
+
+
+
